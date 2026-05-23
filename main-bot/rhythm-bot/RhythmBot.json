@@ -1,0 +1,10 @@
+{
+  "name": "Rhythm Bot",
+  "version": "1.0",
+  "authors": ["Yowen Daniel", "Refin Agus Saputra", "Hania Syakira"],
+  "description": "Bot greedy utama yang memilih target berdasarkan peluang skor terbesar",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}
